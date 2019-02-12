@@ -1,0 +1,3 @@
+My Snipping Tool is a good solution to take screenshots couple time without saving it in SnippingTool.exe. It is useful for me because i mostly want to take sctreenshots of the screen shares of my Colleagues during Video Conference. Before My Snipping Tool, I used to save the image to the folder and click "New" button which makes me unconfortable. But I eventually find sometime to develop a tool what i want to use. 
+
+enjoy!

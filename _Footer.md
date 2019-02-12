@@ -1,0 +1,1 @@
+![Screenshot of the MySnippingTool](https://github.com/TheMaty/MySnippingTools/blob/master/Images/MainForm.jpg)
